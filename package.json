@@ -1,0 +1,16 @@
+
+{
+  "name": "virallens-document-chat",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@virallens/web",
+    "dev:api": "npm run dev --workspace=@virallens/api",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  }
+}
